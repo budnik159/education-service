@@ -1,0 +1,17 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: education-service
+  datasource:
+    url: ${DATABASE_URL}
+    name: ${DATABASE_NAME}
+    username: ${DATABASE_USERNAME}
+    password: ${DATABASE_PASSWORD}
+  liquibase:
+    change-log: db/changelog/db.changelog-master.xml
+
+external-app:
+  accounting: http://accounting-service/api/v1/accounting/allocation
+  resources: http://resources-service/api/v1/resources/check
