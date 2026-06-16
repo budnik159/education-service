@@ -9,7 +9,7 @@ import java.math.BigDecimal;
 
 public record AllocationRequestDTO(
 
-    @NotNull(message = "name не может быть null")
+    @NotNull(message = "requestId не может быть null")
     Long requestId,
 
     @NotBlank(message = "type не может быть пустым")

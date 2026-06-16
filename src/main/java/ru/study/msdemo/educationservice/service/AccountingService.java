@@ -5,6 +5,6 @@ import ru.study.msdemo.educationservice.model.dto.AllocationResponseDTO;
 
 public interface AccountingService {
 
-    AllocationResponseDTO allocateBudget(AllocationRequestDTO allocationRequestDTO);
+    AllocationResponseDTO allocateBudget(AllocationRequestDTO request);
 
 }

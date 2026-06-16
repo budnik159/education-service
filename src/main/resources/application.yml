@@ -15,3 +15,11 @@ spring:
 external-app:
   accounting: http://accounting-service/api/v1/accounting/allocation
   resources: http://resources-service/api/v1/resources/check
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+  instance:
+    prefer-ip-address: true
+    instance-id: ${spring.application.name}:${random.int}

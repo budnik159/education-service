@@ -23,7 +23,7 @@ public record EducationRequestDTO(
         @NotNull(message = "periodFrom не может быть null")
         LocalDate periodFrom,
 
-        @NotNull(message = "periodFrom не может быть null")
+        @NotNull(message = "periodTo не может быть null")
         LocalDate periodTo,
 
         @NotNull(message = "cvUuid не может быть null")
