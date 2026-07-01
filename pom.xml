@@ -18,6 +18,7 @@
 		<springdoc.openapi.version>2.8.9</springdoc.openapi.version>
 		<org.mapstruct.version>1.5.3.Final</org.mapstruct.version>
 		<lombok.mapstruct.version>0.2.0</lombok.mapstruct.version>
+		<pact.version>4.6.20</pact.version>
 	</properties>
 
 	<dependencyManagement>
@@ -97,6 +98,13 @@
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-test</artifactId>
+			<scope>test</scope>
+		</dependency>
+
+		<dependency>
+			<groupId>au.com.dius.pact.consumer</groupId>
+			<artifactId>junit5</artifactId>
+			<version>${pact.version}</version>
 			<scope>test</scope>
 		</dependency>
 	</dependencies>
